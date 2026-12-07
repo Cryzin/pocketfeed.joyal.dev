@@ -1,0 +1,7 @@
+# Setup and how-to notes stay on this computer
+SETUP.md
+downloads/README.md
+
+# Built by the publish workflow
+downloads/latest.json
+_site/

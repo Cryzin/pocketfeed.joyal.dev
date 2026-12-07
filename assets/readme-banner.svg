@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" role="img" aria-label="Pocketfeed">
+<title>Pocketfeed</title>
+<rect width="900" height="260" rx="20" fill="#0E1116"/>
+<g transform="translate(70 50) scale(0.62)"><rect x="39.5" y="14" width="124" height="228" rx="32" fill="none" stroke="#F4F2EE" stroke-width="18"/>
+<circle cx="101.5" cy="94" r="34" fill="none" stroke="#F4F2EE" stroke-width="14"/>
+<circle cx="101.5" cy="94" r="13" fill="#FF5A3C"/>
+<path d="M75.5 206L127.5 206" fill="none" stroke="#FF5A3C" stroke-width="14" stroke-linecap="round"/>
+<path d="M204.03 95.47A46 46 0 0 1 204.03 160.53" fill="none" stroke="#FF5A3C" stroke-width="16" stroke-linecap="round"/>
+
+</g>
+<text x="270" y="128" font-family="Helvetica, Arial, sans-serif" font-size="68" font-weight="700" fill="#F4F2EE">Pocketfeed</text>
+<text x="272" y="176" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#B9B4AC">Low-latency wireless video from phone to computer</text>
+</svg>

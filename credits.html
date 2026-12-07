@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Open source and credits | Pocketfeed</title>
+<meta name="description" content="The open source software and other work used in Pocketfeed, with credits and licences.">
+<meta name="theme-color" content="#0E1116">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="canonical" href="https://pocketfeed.joyal.dev/credits.html">
+<link rel="stylesheet" href="assets/legal.css">
+<script src="assets/consent.js" defer></script>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="brand" href="index.html"><img src="assets/pocketfeed-symbol-small-reversed.svg" width="30" height="30" alt="">Pocketfeed</a>
+  <div class="links"><a href="index.html#features">Features</a><a href="index.html#faq">FAQ</a><a href="index.html#download">Download</a></div>
+</div></nav>
+<main><article>
+<span class="kicker">Credits</span>
+<h1>Open source and credits</h1>
+<p class="meta">Last updated December 5, 2026</p>
+
+<div class="sum"><p><b>In short.</b> Pocketfeed stands on the work of many open source authors. Thank you. This page names the main ones. The full licence texts also ship inside each app, on its About page (on Android, at the bottom of Settings).</p></div>
+
+<h2>Sharing with OBS and other programs</h2>
+<p><b>Spout2</b> (Windows). The Share with Spout feature follows the Spout2 sender design by the Spout authors, so that OBS, vMix, Resolume and similar programs can pick up the picture. Spout2 is under the BSD 2-Clause License. <a href="https://github.com/leadedge/Spout2">github.com/leadedge/Spout2</a></p>
+<p><b>Syphon</b> (Mac). The server part of the Syphon framework is built into the Mac app. Copyright 2010 to 2020 bangnoise (Tom Butterworth) and vade (Anton Marini), under the BSD licence. Changes made for Pocketfeed are marked in the files. <a href="https://syphon.github.io">syphon.github.io</a></p>
+<p>The OBS plugin for Spout and OBS's Syphon source are separate projects that you install yourself. Pocketfeed does not include them.</p>
+
+<h2>Windows app</h2>
+<p><b>egui and eframe</b> by Emil Ernerfeldt and contributors draw the window, under the MIT or Apache 2.0 licence. <a href="https://github.com/emilk/egui">github.com/emilk/egui</a></p>
+<p><b>Fonts</b> built into egui: Ubuntu Light (Ubuntu Font Licence), Hack (MIT and Bitstream Vera licence), Noto Emoji (SIL Open Font License 1.1) and Emoji Icon Font (MIT).</p>
+<p><b>Rust libraries.</b> The app is written in Rust and uses about 150 open source libraries, mostly under the MIT and Apache 2.0 licences. Each is listed with its licence in the full notices file below.</p>
+
+<h2>Android app</h2>
+<p><b>AndroidX Core KTX</b> and the <b>Kotlin standard library</b>, under the Apache License 2.0.</p>
+<p><b>Google Play services code scanner</b> reads the pairing QR code. It is provided by Google under its own terms and is not open source.</p>
+
+<h2>This website</h2>
+<p>Platform icons are from <a href="https://tabler.io/icons">Tabler Icons</a>, copyright &copy; Pawe&#322; Kuna, used under the MIT License. The site uses your device's own fonts.</p>
+
+<h2>Full licence texts</h2>
+<p>These files are the same notices that ship inside the apps.</p>
+<ul>
+<li><a href="assets/licences/windows.txt">Windows app notices</a> (large)</li>
+<li><a href="assets/licences/mac.txt">Mac app notices</a></li>
+<li><a href="assets/licences/android.txt">Android app notices</a></li>
+</ul>
+
+<h2>Trademarks</h2>
+<p>Windows and Microsoft are trademarks of Microsoft Corporation. Mac, macOS and Apple are trademarks of Apple Inc. Android and Google Play are trademarks of Google LLC. OBS Studio, Spout, Syphon, vMix, Resolume and other product names belong to their owners. Pocketfeed is not affiliated with or endorsed by them. Names are used only to say what Pocketfeed works with.</p>
+
+<h2>Contact</h2>
+<p>If we have missed a credit or got one wrong, tell us at <a href="mailto:pocketfeed@joyal.dev">pocketfeed@joyal.dev</a> and we will fix it.</p>
+</article></main>
+<footer><div class="wrap">
+  <a class="brand" href="index.html"><img src="assets/pocketfeed-symbol-small-reversed.svg" width="26" height="26" alt="">Pocketfeed</a>
+  <span>&copy; <span class="yr">2026</span> joyal.dev. All rights reserved.</span>
+  <div class="r"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="credits.html">Credits</a><a href="#" data-cookie-settings>Cookie settings</a></div>
+</div></footer>
+<script>document.querySelectorAll(".yr").forEach(function(e){e.textContent=new Date().getFullYear()})</script>
+</body>
+</html>

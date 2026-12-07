@@ -1,0 +1,21 @@
+# Keep Unix line endings for text files so builds behave the same on every computer.
+* text=auto eol=lf
+
+# Windows-only scripts that need Windows line endings.
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+
+# Files that are never text.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.icns binary
+*.zip binary
+*.apk binary
+*.jar binary
+*.ttf binary
+*.woff binary
+*.woff2 binary
